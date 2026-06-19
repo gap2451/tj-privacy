@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Polityka prywatności – GoldJournal</title>
+  <meta name="description" content="Polityka prywatności aplikacji GoldJournal – dziennik tradera.">
+  <style>
+    :root {
+      --bg: #0A0B0F;
+      --surface: #16191F;
+      --surface-2: #1E222B;
+      --border: #2A2F3A;
+      --gold: #E9B54A;
+      --gold-light: #F4CE6E;
+      --gold-dark: #D69A22;
+      --blue: #4C8DFF;
+      --text: #ECEEF2;
+      --text-dim: #A4ACBb;
+      --text-mute: #6E7682;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px 80px; }
+    header {
+      text-align: center;
+      padding: 64px 20px 40px;
+      background:
+        radial-gradient(120% 80% at 50% -10%, rgba(233,181,74,0.14), rgba(233,181,74,0) 60%);
+    }
+    .logo {
+      display: inline-flex; align-items: center; gap: 12px;
+      margin-bottom: 18px;
+    }
+    .logo .mark {
+      width: 40px; height: 40px; border-radius: 11px;
+      background: linear-gradient(135deg, var(--gold-light), var(--gold-dark));
+      display: grid; place-items: center;
+      box-shadow: 0 8px 28px rgba(233,181,74,0.35);
+    }
+    .logo .mark svg { width: 22px; height: 22px; display: block; }
+    .logo .name {
+      font-size: 22px; font-weight: 700; letter-spacing: 0.2px;
+      background: linear-gradient(135deg, var(--gold-light), var(--gold-dark));
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    h1 {
+      font-size: 34px; line-height: 1.2; margin: 8px 0 10px; font-weight: 750;
+      letter-spacing: -0.4px;
+    }
+    .updated {
+      display: inline-block; margin-top: 6px;
+      font-size: 13px; color: var(--gold-light);
+      background: rgba(233,181,74,0.10);
+      border: 1px solid rgba(233,181,74,0.25);
+      padding: 5px 12px; border-radius: 999px;
+    }
+    .card {
+      background: linear-gradient(180deg, var(--surface), var(--surface-2));
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 10px 28px 26px;
+      margin-top: 28px;
+      box-shadow: 0 18px 50px rgba(0,0,0,0.35);
+    }
+    section { padding-top: 20px; }
+    section + section { border-top: 1px solid var(--border); }
+    h2 {
+      font-size: 18px; margin: 14px 0 8px; font-weight: 680;
+      display: flex; align-items: baseline; gap: 10px;
+    }
+    h2 .num {
+      font-size: 13px; font-weight: 700; color: var(--gold);
+      min-width: 22px;
+    }
+    p { margin: 8px 0; color: var(--text-dim); }
+    strong { color: var(--text); font-weight: 650; }
+    ul { margin: 10px 0; padding-left: 6px; list-style: none; }
+    li { position: relative; padding-left: 22px; margin: 7px 0; color: var(--text-dim); }
+    li::before {
+      content: ""; position: absolute; left: 4px; top: 11px;
+      width: 6px; height: 6px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold-light), var(--gold-dark));
+    }
+    a { color: var(--gold-light); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .contact {
+      margin-top: 28px; text-align: center;
+      background: rgba(76,141,255,0.06);
+      border: 1px solid rgba(76,141,255,0.18);
+      border-radius: 16px; padding: 22px;
+    }
+    .contact .label { font-size: 13px; color: var(--text-mute); text-transform: uppercase; letter-spacing: 1px; }
+    .contact a { font-size: 18px; font-weight: 650; }
+    .disclaimer {
+      margin-top: 22px; padding: 16px 20px;
+      border-left: 3px solid var(--gold);
+      background: rgba(233,181,74,0.06);
+      border-radius: 0 12px 12px 0;
+      font-size: 14px; color: var(--text-dim);
+    }
+    footer {
+      text-align: center; margin-top: 40px;
+      font-size: 13px; color: var(--text-mute);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="3" y="11" width="3.5" height="9" rx="1" fill="#0A0B0F"/>
+          <rect x="10.25" y="5" width="3.5" height="15" rx="1" fill="#0A0B0F"/>
+          <rect x="17.5" y="8" width="3.5" height="12" rx="1" fill="#0A0B0F"/>
+        </svg>
+      </span>
+      <span class="name">GoldJournal</span>
+    </div>
+    <h1>Polityka prywatności</h1>
+    <span class="updated">Ostatnia aktualizacja: 19.06.2026</span>
+  </header>
+
+  <div class="wrap">
+    <div class="card">
+
+      <section>
+        <h2><span class="num">1</span> Administrator danych</h2>
+        <p>Aplikacja <strong>GoldJournal</strong> („Aplikacja") jest udostępniana przez
+        <strong>dewelopera aplikacji GoldJournal</strong>. Kontakt w sprawach dotyczących
+        prywatności: <a href="mailto:goldjournal@proton.me">goldjournal@proton.me</a>.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">2</span> Jakie dane przetwarzamy</h2>
+        <ul>
+          <li><strong>Adres e-mail</strong> – do założenia konta i logowania.</li>
+          <li><strong>Dane transakcji</strong> wprowadzone lub zaimportowane przez użytkownika
+            (instrument, ceny, wielkość, daty, wynik, notatki, tagi, emocje, strategie).</li>
+          <li><strong>Zdjęcia</strong> dodane ręcznie przez użytkownika do transakcji.</li>
+          <li><strong>Dane techniczne</strong> niezbędne do działania (token sesji).</li>
+        </ul>
+        <p>Nie zbieramy lokalizacji, kontaktów ani danych reklamowych.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">3</span> Cel i podstawa przetwarzania</h2>
+        <p>Dane służą wyłącznie do działania Aplikacji (prowadzenie dziennika tradingowego,
+        statystyki, synchronizacja między urządzeniami). Podstawą jest wykonanie usługi
+        na żądanie użytkownika.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">4</span> Gdzie przechowujemy dane</h2>
+        <p>Dane przechowujemy u dostawcy infrastruktury <strong>Supabase</strong> (baza
+        PostgreSQL i magazyn plików). Dostęp do danych jest ograniczony do właściciela konta
+        (mechanizm Row Level Security – każdy widzi tylko swoje dane).</p>
+      </section>
+
+      <section>
+        <h2><span class="num">5</span> Udostępnianie danych</h2>
+        <p>Nie sprzedajemy ani nie udostępniamy danych osobom trzecim w celach marketingowych.
+        Korzystamy z podwykonawcy technicznego (Supabase) wyłącznie w celu przechowywania danych.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">6</span> Kalendarz makro (newsy)</h2>
+        <p>Aplikacja pobiera publiczny kalendarz wydarzeń ekonomicznych. Nie wiąże się to z
+        przekazywaniem Twoich danych osobowych na zewnątrz.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">7</span> Prawa użytkownika</h2>
+        <p>Masz prawo do wglądu, poprawienia i <strong>usunięcia</strong> swoich danych.
+        Usunięcie konta i wszystkich danych możesz uzyskać przez funkcję usunięcia konta
+        w Aplikacji (Ustawienia → „Usuń konto na stałe") lub kontaktując się pod adresem
+        <a href="mailto:goldjournal@proton.me">goldjournal@proton.me</a>.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">8</span> Bezpieczeństwo</h2>
+        <p>Połączenie z serwerem jest szyfrowane (HTTPS). Hasła są przechowywane w postaci
+        zahaszowanej po stronie dostawcy uwierzytelniania.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">9</span> Dzieci</h2>
+        <p>Aplikacja nie jest przeznaczona dla osób poniżej 18 roku życia.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">10</span> Zastrzeżenie</h2>
+        <p>Aplikacja jest narzędziem do prowadzenia dziennika i analizy własnych transakcji.</p>
+        <div class="disclaimer">
+          <strong>Nie stanowi porady inwestycyjnej</strong> ani rekomendacji. Decyzje
+          inwestycyjne podejmujesz na własną odpowiedzialność.
+        </div>
+      </section>
+
+      <section>
+        <h2><span class="num">11</span> Zmiany</h2>
+        <p>Zmiany polityki będą publikowane pod tym samym adresem z datą aktualizacji.</p>
+      </section>
+
+    </div>
+
+    <div class="contact">
+      <div class="label">Kontakt</div>
+      <a href="mailto:goldjournal@proton.me">goldjournal@proton.me</a>
+    </div>
+
+    <footer>
+      © 2026 GoldJournal · Polityka prywatności
+    </footer>
+  </div>
+</body>
+</html>
